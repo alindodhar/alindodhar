@@ -45,7 +45,7 @@ An Android application designed to organize studying, improve productivity, and 
 - Offline study tools
 - Backup and restore
 
-[View Repository →](https://github.com/alindodhar/EduCore-Pro) . [Download APK →]https://github.com/alindodhar/EduCore-Pro/releases/latest/download/EduCore-v2.0-Pro.apk)
+[View Repository →](https://github.com/alindodhar/EduCore-Pro) . (https://github.com/alindodhar/EduCore-Pro/releases/latest/download/EduCore-v2.0-Pro.apk)
 
 ---
 
