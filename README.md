@@ -1,66 +1,101 @@
-# 👋 Hey, I'm an Independent Developer
+# 👋 Hey, I'm Argho Dhar
 
-I enjoy building useful digital products and exploring ideas through code.
+### Independent Developer
 
-I believe in keeping things simple, practical, and user-focused.
+I enjoy turning ideas into practical digital products.
+
+I focus on building useful applications with clean design, simple experiences, and meaningful features.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 💰 [Hisab — Personal Finance Manager](https://github.com/alindodhar/Hisab-App)
+### <img src="./assets/hisab-icon.webp.png" width="48" height="48" align="center" /> &nbsp; Hisab
 
-A simple and smooth Android application designed to help manage everyday finances.
+**Personal Finance Manager**
 
-**Key Features**
-- Transaction and wallet management
-- Dena-Paona ledger
-- Budget and savings goals
-- Personal notes and checklists
-- Spend recap and financial insights
-
-### 🎓 [EduCore PRO — Offline Study Hub](https://github.com/alindodhar/EduCore-Pro)
-
-A personal study hub designed to make learning, revision, and academic planning easier.
+A simple, offline-first Android application designed to make personal financial management easier.
 
 **Key Features**
-- Study dashboard and exam countdown
-- Focus timer with custom sessions
-- Syllabus and chapter tracker
-- Smart flashcards and quiz mode
-- Mistakes notebook
-- Calculator, Scratchpad and GPA Calculator
-- Offline ambient sound synthesizer
-- JSON backup and restore
+- Transaction management
+- Personal notes
+- Ledger management
+- Quick transaction templates
+- Saving goals
+- Custom categories
+- Local database storage
+
+[View Repository →](https://github.com/alindodhar/Hisab-App)
 
 ---
-### 📊 [Mess — Smart Mess Management](https://github.com/alindodhar/Mess)
 
-A simple and organized Android application designed to make everyday mess management easier.
+### <img src="./assets/educore-icon.webp.png" width="48" height="48" align="center" /> &nbsp; EduCore PRO
+
+**Your Personal Offline Study Hub**
+
+An Android application designed to organize studying, improve productivity, and make learning more convenient.
 
 **Key Features**
+- Study dashboard
+- Focus timer
+- Syllabus and chapter tracker
+- Flashcards and quiz mode
+- Exam countdown
+- GPA Calculator
+- Offline study tools
+- Backup and restore
 
-- Member and account management
+[View Repository →](https://github.com/alindodhar/EduCore-Pro)
+
+---
+
+### <img src="./assets/mess-icon.webp.png" width="48" height="48" align="center" /> &nbsp; Mess
+
+**Smart Mess Management**
+
+An offline-first Android application designed to simplify everyday mess management and accounting.
+
+**Key Features**
+- Member management
 - Daily meal tracking
 - Deposit and expense management
 - Shopping list management
-- Monthly reports and summaries
-- Offline-first experience
+- Monthly reports
+- PDF and CSV export
+- Backup and restore
+- English and বাংলা support
 
-**[View Repository](https://github.com/alindodhar/Mess) · [Download APK](https://github.com/alindodhar/Mess/releases/latest)**
+**Version:** 4.5.0
+
+[View Repository →](https://github.com/alindodhar/Mess) · [Download APK →](https://github.com/alindodhar/Mess/releases/latest)
+
+---
 
 ## 🎯 What I'm Focused On
 
-- Building useful digital products
-- Improving software development skills
-- Exploring new ideas and technologies
+- Building practical Android applications
+- Exploring new technologies
+- Improving development skills
 - Creating clean and user-friendly experiences
+- Turning creative ideas into real products
+
+---
+
+## 🛠️ Technologies & Tools
+
+- Kotlin
+- Android Studio
+- Jetpack Compose
+- Room Database
+- Git & GitHub
 
 ---
 
 ## 📌 Currently Building
 
-Hisab, EduCore PRO & Mess — Building practical tools for everyday life.
+**Hisab · EduCore PRO · Mess**
+
+Building practical tools for everyday life.
 
 ---
 
@@ -70,5 +105,12 @@ Hisab, EduCore PRO & Mess — Building practical tools for everyday life.
 
 ---
 
-<sub>Independent Developer • Building, Learning & Improving.</sub>
+<p align="center">
+  <b>Independent Developer</b>
+  <br/>
+  <i>Building. Learning. Improving.</i>
+</p>
 
+<p align="center">
+  © 2026 Argho Dhar. All Rights Reserved.
+</p>
