@@ -65,8 +65,6 @@ An offline-first Android application designed to simplify everyday mess manageme
 - Backup and restore
 - English and বাংলা support
 
-**Version:** 4.5.0
-
 [View Repository →](https://github.com/alindodhar/Mess) · [Download APK →](https://github.com/alindodhar/Mess/releases/latest)
 
 ---
