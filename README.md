@@ -34,24 +34,20 @@ A personal study hub designed to make learning, revision, and academic planning 
 - JSON backup and restore
 
 ---
-### Mess — Smart Mess Management
+### 📊 [Mess — Smart Mess Management](https://github.com/alindodhar/Mess)
 
-A simple Android application designed to make mess management easier.
+A simple and organized Android application designed to make everyday mess management easier.
 
-- Member Management
-- Daily Meal Tracking
-- Deposit & Expense Management
-- Shopping Management
-- Monthly Reports
+**Key Features**
+
+- Member and account management
+- Daily meal tracking
+- Deposit and expense management
+- Shopping list management
+- Monthly reports and summaries
 - Offline-first experience
 
-**Platform:** Android
-
-**Developer:** Argho
-
-**Version:** 4.5.0
-
-**[View Repository](https://github.com/alindodhar/Mess) · [Download APK](https://github.com/alindodhar/Mess/releases/latest)
+**[View Repository](https://github.com/alindodhar/Mess) · [Download APK](https://github.com/alindodhar/Mess/releases/latest)**
 
 ## 🎯 What I'm Focused On
 
@@ -64,7 +60,7 @@ A simple Android application designed to make mess management easier.
 
 ## 📌 Currently Building
 
-**EduCore PRO & Hisab** — Building practical tools for everyday life.
+Hisab, EduCore PRO & Mess — Building practical tools for everyday life.
 
 ---
 
