@@ -25,7 +25,7 @@ A simple, offline-first Android application designed to make personal financial 
 - Custom categories
 - Local database storage
 
-[View Repository →](https://github.com/alindodhar/Hisab-App)
+[View Repository →](https://github.com/alindodhar/Hisab-App) . [Download APK →](https://github.com/alindodhar/Hisab-App/releases/latest)
 
 ---
 
